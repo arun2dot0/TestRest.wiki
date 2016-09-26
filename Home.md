@@ -3,14 +3,14 @@
 I am constantly involved in developing backend services for team and
 worked on simple framework to test the services. Here is thought behind the framework .
 
-###Http Responses have some constant response ###
+###Http Responses have some constant response###
 
 Services provide a response to indicate if the request was successful .
 Some cases it would be just HTTP Status  =200 , other times its  part of JSON respose
 like "status":"OK" . Framework test all the response for this response before procedding
 to the actual test
 
-###Set URL , HTTP Headers once### 
+###Set URL , HTTP Headers once###
 
 Base URL and the HTTP Headers to be setup can be setup once
 and can be reused for all the tests .
